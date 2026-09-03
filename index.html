@@ -12,29 +12,47 @@
 <body>
     <section>
         <header class="flex items-center justify-between px-5 py-4">
-            <!-- <div class="">
-                <i class="fa-solid fa-bars-staggered text-[24px]"></i>
-            </div> -->
-
-            <div> 
-                <img src="imges/logo.png" alt="logo" class="">
+            <div class="block lg:hidden">
+                <i class="fa-solid fa-bars-staggered md:text-[24px]"></i>
             </div>
-            <div class="w-1/2 max-w-[70%] flex">
-                <input type="text" name="" placeholder="Search for products" class="bg-gray-100 border-1 border-gray-200 rounded-4xl text-sm w-full p-3">
-                 <button class="bg-[#a6489c]  hover:bg-[#71316a] cursor-pointer text-white text-sm font-semibold px-[40px] relative left-[-125px] rounded-4xl my-1">Search</button>
+
+            <div class="w-[150px]"> 
+                <img src="imges/logo.png" alt="logo" class="w-full ">
+            </div>
+            <div class="w-1/2 max-w-[70%] flex hidden lg:flex">
+                <input type="text" name="" placeholder="Search for products" class="bg-gray-100 border-1 
+                    border-gray-200 rounded-4xl outline-none text-sm w-full p-3 ">
+                 <button class="bg-[#a6489c]  hover:bg-[#71316a] cursor-pointer text-white text-sm font-semibold
+                  px-[40px] relative left-[-125px] rounded-4xl my-1">Search</button>
             </div>
             <div>
-                <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
-                <i class="fa-regular fa-user text-xl text-gray-400"></i>
-                <i class="fa-regular fa-heart  text-xl text-gray-400"></i>
-                <span class="relative top-[-11px] left-[-11px] bg-fuchsia-700 rounded-4xl font-semibold text-[10px] py-[1px] px-[5px] text-white ">0</span>
-                <i class="fa-solid fa-cart-shopping  text-xl text-gray-400"></i>
-                 <span class="relative top-[-11px] left-[-11px] bg-fuchsia-700 rounded-4xl text-[10px] py-[1px] px-[5px] text-white font-semibold ">0</span>
-                <span class="text-gray-400">RS.0</span>
+                <div class="inline-block">
+                    <a href="" class=" sm:block lg:hidden">
+                    <i class="fa-solid fa-magnifying-glass text-xl text-gray-400"></i></a>
+                </div>
+                <div class="inline-block">
+                    <a href="" class="hidden sm:block"><i class="fa-regular fa-user text-xl text-gray-400 "></i></a>
+                </div>
+                <div class=" hidden sm:inline-block">
+                    <a href="" class=""><i class="fa-regular fa-heart  text-xl text-gray-400 "></i></a>
+                   <span class="relative top-[-11px] left-[-11px] bg-fuchsia-700 rounded-4xl 
+                    font-semibold text-[10px] py-[1px] px-[5px] text-white ">0</span> 
+                </div>
+                <div class="inline-block">
+                    <a href=""><i class="fa-solid fa-cart-shopping  text-xl text-gray-400"></i></a>
+                    <span class="relative top-[-11px] left-[-11px] bg-fuchsia-700 rounded-4xl
+                    text-[10px] py-[1px] px-[5px] text-white font-semibold ">0</span>
+                    <span class="text-gray-400 hidden sm:inline-block">RS.0</span>
+                </div>
+                
+                
+                
+                
+                 
             </div>
 
         </header>
-        <nav class="bg-[#a6489c] p-4 flex items-center justify-center">
+        <nav class="bg-[#a6489c] p-4 flex items-center justify-center hidden lg:flex">
              <ul class="flex gap-7 text-white text-sm font-normal">
                     <li ><a href="">HOME</a></li>
                     <li><a href="">FASHION <i class="fa-solid fa-chevron-down
@@ -59,7 +77,8 @@
                      text-gray-200 text-[8px]  relative top-[-4px]"></i>  </a></li>
                     <li><a href="">BIRTHDAY <i class="fa-solid fa-chevron-down
                      text-gray-200 text-[8px]  relative top-[-4px]"></i>  </a></li>
-                    <li><a href="">SALE  </a> <span class="relative top-[-15px] left-[-11px] bg-red-700 rounded-4xl text-[10px] py-[1px] px-[5px] text-white font-semibold ">Hot</span></li>
+                    <li><a href="">SALE  </a> <span class="relative top-[-15px] left-[-11px] bg-red-700 rounded-4xl
+                     text-[10px] py-[1px] px-[5px] text-white font-semibold ">Hot</span></li>
                     <li><a href="">NEW ARRIVAL </a></li>
             </ul>
         </nav>
@@ -97,7 +116,7 @@
             <p class="italic text-gray-600">Enjoy the all best products</p>
         </div>
         <!-- Best seller section -->
-        <div class="flex gap-5">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-5">
             <div class="border-1 border-gray-200 rounded-xl hover:border-[#a6489c]">
                 <div>
                     <div class="rounded-t-xl overflow-hidden">
@@ -210,7 +229,7 @@
                 <a href="#"><img src="imges/Baby_store_banner.webp" alt="" class="w-full"></a>
             </div>
         </div>
-        <div class="grid grid-cols-4 gap-7">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-7">
             <div><a href=""><img src="imges/sleepsuits.webp" alt=""></a> </div>
             <div><a href=""><img src="imges/Bodysuits_Rompers.webp" alt=""></a> </div>
             <div><a href=""><img src="imges/Swaddles_024cad7b-0fff-486a-a457-c99e159b7161.webp" alt=""></a> </div>
@@ -234,7 +253,7 @@
             <p class="italic text-gray-600">Discover What's New!</p>
         </div>
         <!-- new Arrivals section -->
-        <div class="grid grid-cols-5 gap-5">
+        <div class="grid grid-cols-2 md:grid-cols-5  gap-5">
             <div class="border-1 border-gray-200 rounded-xl hover:border-[#a6489c]">
                 <div>
                     <div class="rounded-t-xl overflow-hidden">
@@ -347,7 +366,7 @@
                 <img src="imges/Kid_s_fashion.avif" alt="" class="w-full">
             </div>
         </div>
-        <div class="grid grid-cols-4 gap-7">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-7">
             <div><a href=""></a><img src="imges/Pajama_Sets.webp" alt=""></div>
             <div><a href=""></a><img src="imges/Ethnic_Wear.webp" alt=""></div>
             <div><a href=""></a><img src="imges/Kurta_Shalwar.webp" alt=""></div>
@@ -360,7 +379,7 @@
         <div>
             <img src="imges/Footwear_3c.avif" alt="" class="w-full">
         </div>
-                <div class="grid grid-cols-4 gap-7">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-7">
             <div><a href=""></a><img src="imges/Socks_Booties.webp" alt=""></div>
             <div><a href=""></a><img src="imges/Shoes_.webp" alt=""></div>
             <div><a href=""></a><img src="imges/Slippers.webp" alt=""></div>
@@ -376,7 +395,7 @@
             </div>
             <p class="italic text-gray-600">Enjoy the new Products</p>
         </div>
-        <div class="grid grid-cols-5 gap-5">
+        <div class="grid grid-cols-2 md:grid-cols-5  gap-5">
             <div class="border-1 border-gray-200 rounded-xl hover:border-[#a6489c]">
                 <div>
                     <div class="rounded-t-xl overflow-hidden">
@@ -487,7 +506,7 @@
         <div>
             <img src="imges/More_To_explore.avif" alt="" class="w-full">
         </div>
-                <div class="grid grid-cols-4 gap-7">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-7">
             <div><a href=""></a><img src="imges/diapering.webp" alt=""></div>
             <div><a href=""></a><img src="imges/bath.webp" alt=""></div>
             <div><a href=""></a><img src="imges/feeding.webp" alt=""></div>
@@ -503,7 +522,7 @@
         
     </main>
     <footer>
-        <div class="grid grid-cols-2 bg-gray-100 p-8 pb-[70px] gap-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 bg-gray-100 p-8 pb-[70px] gap-5">
             <div>
                 <h2 class="text-[#a6489c] text-4xl font-semibold">Online Baby Store</h2>
                 <article class="text-xl text-gray-500 px-1 py-4   text-justify">Baby Planet is simply the one 
@@ -529,11 +548,12 @@
             </div>
         </div>
         <div class="bg-[#a6489c] p-5">
-            <div class="grid grid-cols-4 py-9 gap-8 ">
+            <div class="grid sm:grid-cols-2 md:grid-cols-4 py-9 gap-8  ">
                 <div>
                     <h2 class="text-4xl text-white">Address</h2>
                     <a href="#" class="p-4">
-                        <p class="text-white text-lg text-justify">Baby planet warehouse, Block A, Zacotex buildings, 1km roohi naala, 22km ferozepur road.</p>
+                        <p class="text-white text-lg text-justify">Baby planet warehouse, Block A, 
+                            Zacotex buildings, 1km roohi naala, 22km ferozepur road.</p>
                         <p class="text-white  text-lg">Lahore</p>
                     </a>
                 </div>
@@ -564,20 +584,20 @@
                 </div>
             </div>
             <hr class="text-gray-300">
-            <div class="flex py-[100px] justify-evenly">
-                <div class="w-[30%]">
+            <div class="flex flex-col md:flex-row py-[100px] justify-evenly">
+                <div class="sm:w-full md:w-[30%] ">
                     <h2 class="text-4xl text-gray-200">Be the First to Know</h2>
                     <p class="text-lg text-gray-200 my-5">Get all the latest information on Events, 
                         Sales and Offers. Sign up for newsletter today.</p>
                 </div>
-                <div class="w-2/5">
+                <div class="sm:w-full md:w-2/5">
                     <div class="border-2 border-red-600 flex items-center w-3/4">
                     <input type="email" placeholder="Your email address" class="p-4 w-full bg-white outline-none">
                     <a href="#" class="bg-[#a6489c] text-gray-200 font-semibol text-center px-5" >Subscribe</a></div>
                 </div>
             </div>
         </div>
-        <div class="grid grid-cols-5 my-[100px] px-5">
+        <div class="grid grid-cols-1 md:grid-cols-5 my-[100px] px-5">
             <div>
                 <h2 class="text-2xl mb-7">About</h2>
                 <ul class="text-gray-600 text-xl">
@@ -597,7 +617,7 @@
             </div>
             <div>
                 <h2 class="text-2xl mb-7">Support</h2>
-                <ul class="text-gray-600 text-xl leading-[2]">
+                <ul class="text-gray-600 text-xl leading-[2] hidden md:block">
                     <li> <a href="#" class="hover:text-[#a6489c]">Contact Us</a></li>
                     <li> <a href="#" class="hover:text-[#a6489c]">FAQ's</a></li>
                 </ul>
@@ -647,7 +667,7 @@
                 hover:ease-in-out hover:bg-white hover:text-[#a6489c]"><i class="fa-brands fa-youtube"></i></span> </a>   
             </div>
         </div>
-        <p class="mt-[50px] px-2 text-lg text-gray-600">Copyright © 2026 Baby Planet all rights reserved.</p>
+        <p class="mt-[50px] px-2 text-lg text-gray-600 text-center md:text-start">Copyright © 2026 Baby Planet all rights reserved.</p>
     </footer>
 </body>
 </html>
